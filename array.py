@@ -19,3 +19,10 @@ average = total / len(scores)
 print("Scores:", scores)
 print("Sum of Scores:", total)
 print("Average of Scores:", average)
+
+min=min(scores)
+max=max(scores)
+
+print(f"Minimum {min}")
+
+print(f"Maximum {max}")
